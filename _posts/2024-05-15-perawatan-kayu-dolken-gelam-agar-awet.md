@@ -50,7 +50,7 @@ reviews:
   date: '2025-01-01'
   comment: Artikel lengkap tentang maintenance kayu dolken. Tips penanganan musim
     hujan sangat relevan untuk kondisi tropis Indonesia. Recommended!
-like_count: 107
+like_count: 108
 comment_count: 16
 share_count: 44
 labels:
@@ -423,8 +423,8 @@ kesimpulan:
   cta_description: 'Kayu dolken gelam berkualitas tinggi dari kami lebih mudah dirawat
     karena: Grade A bebas defect, properly dried, dan natural resistance optimal.'
   cta_link: "/kontak"
-total_updates: 26
-last_modified_at: '2026-11-02 09:23:04 +0000'
+total_updates: 27
+last_modified_at: '2026-11-15 14:17:47 +0000'
 ---
 
 <div class="article-intro py-4">

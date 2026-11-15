@@ -47,9 +47,9 @@ reviews:
   date: '2025-01-04'
   comment: Ide ceiling accent dan partisi dari kayu dolken sangat kreatif. Tips pemilihan
     finishing untuk area outdoor cafe juga sangat berguna. Recommended!
-like_count: 17
+like_count: 20
 comment_count: 0
-share_count: 8
+share_count: 10
 mengapa_memilih:
   title: Mengapa Cafe Modern Memilih Kayu Dolken?
   paragraph_1: Di era Instagram-able cafe, kayu dolken gelam menjadi pilihan cerdas
@@ -509,8 +509,8 @@ tips_desain:
       icon: bi-tools
       color: warning
       text: DIY simple projects, hire pro untuk complex installation
-total_updates: 9
-last_modified_at: '2026-10-04 14:02:44 +0000'
+total_updates: 10
+last_modified_at: '2026-11-15 14:17:47 +0000'
 ---
 
 <!-- ========================================================================== -->
@@ -528,3 +528,11 @@ last_modified_at: '2026-10-04 14:02:44 +0000'
 <section id="tips-desain">
   {% include components/inspirasi/block--tips-desain.html %}
 </section>
+---
+
+**Komentar - 15 November 2026**
+
+💬 **Dedi Eko** (Denpasar)
+
+> "Artikel ini on point, investasi yang bagus, Sukses selalu"
+
