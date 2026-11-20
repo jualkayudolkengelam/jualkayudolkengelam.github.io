@@ -319,11 +319,11 @@ tentang_kota:
     - "<strong>Slipi</strong> Kawasan bisnis dan perkantoran strategis"
     info_tambahan: Jakarta Barat terhubung dengan transportasi umum yang baik termasuk
       MRT, LRT, dan TransJakarta dengan rute ke seluruh Jakarta.
-like_count: 23
+like_count: 24
 comment_count: 0
 share_count: 11
-total_updates: 11
-last_modified_at: '2026-10-30 05:34:09 +0000'
+total_updates: 12
+last_modified_at: '2026-11-20 10:01:25 +0000'
 ---
 
 <section id="hero-jual-kayu-dolken">

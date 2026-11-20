@@ -683,11 +683,11 @@ tentang_kota:
     info_tambahan: Keberadaan puluhan perguruan tinggi menjadikan Surabaya kota pelajar
       terbesar di Indonesia Timur, menciptakan ekosistem inovasi, startup teknologi,
       dan industri kreatif yang dinamis dan terus berkembang.
-like_count: 34
+like_count: 37
 comment_count: 0
 share_count: 15
-total_updates: 18
-last_modified_at: '2026-11-13 12:02:49 +0000'
+total_updates: 19
+last_modified_at: '2026-11-20 10:01:25 +0000'
 ---
 
 <!-- ========================================================================

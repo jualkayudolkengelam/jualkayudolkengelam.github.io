@@ -698,11 +698,11 @@ tentang_kota:
     info_tambahan: Dengan armada sendiri dan mitra logistik terpercaya, kami menjamin
       pengiriman tepat waktu dan aman ke seluruh Jawa-Bali, dari kota besar hingga
       area terpencil.
-like_count: 42
+like_count: 44
 comment_count: 2
-share_count: 15
-total_updates: 18
-last_modified_at: '2026-11-15 14:17:47 +0000'
+share_count: 16
+total_updates: 19
+last_modified_at: '2026-11-20 10:01:25 +0000'
 ---
 
 <!-- ========================================================================

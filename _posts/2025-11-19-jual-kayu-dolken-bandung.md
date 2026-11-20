@@ -669,11 +669,11 @@ tentang_kota:
     info_tambahan: Keberadaan puluhan kampus menjadikan Bandung kota dengan populasi
       mahasiswa terbesar di Indonesia, menciptakan ekosistem bisnis kuliner, kos-kosan,
       dan industri kreatif yang dinamis.
-like_count: 34
+like_count: 35
 comment_count: 0
-share_count: 7
-total_updates: 18
-last_modified_at: '2026-10-30 05:34:09 +0000'
+share_count: 9
+total_updates: 19
+last_modified_at: '2026-11-20 10:01:25 +0000'
 ---
 
 <!-- ========================================================================
