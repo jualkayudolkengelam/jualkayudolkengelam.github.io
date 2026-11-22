@@ -698,11 +698,11 @@ tentang_kota:
     info_tambahan: Dengan armada sendiri dan mitra logistik terpercaya, kami menjamin
       pengiriman tepat waktu dan aman ke seluruh Jawa-Bali, dari kota besar hingga
       area terpencil.
-like_count: 44
+like_count: 47
 comment_count: 2
-share_count: 16
-total_updates: 19
-last_modified_at: '2026-11-20 10:01:25 +0000'
+share_count: 18
+total_updates: 20
+last_modified_at: '2026-11-22 14:53:33 +0000'
 ---
 
 <!-- ========================================================================
@@ -778,3 +778,11 @@ last_modified_at: '2026-11-20 10:01:25 +0000'
 💬 **Dani Irwan** (Bandung)
 
 > "Butuh pencerahan, mengenai garansi, Ditunggu jawabannya"
+---
+
+**Komentar - 22 November 2026**
+
+💬 **Adi Haris** (Surabaya)
+
+> "Benar sekali, investasi yang bagus, Exactly"
+

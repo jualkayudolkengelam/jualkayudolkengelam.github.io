@@ -362,11 +362,11 @@ tentang_kota:
       di Jakarta Timur"
     info_tambahan: Jakarta Timur terhubung dengan jalan tol Jagorawi, TB Simatupang,
       dan akses kereta commuter yang menghubungkan ke pusat kota Jakarta.
-like_count: 17
+like_count: 18
 comment_count: 0
-share_count: 9
-total_updates: 10
-last_modified_at: '2026-11-15 14:17:47 +0000'
+share_count: 10
+total_updates: 11
+last_modified_at: '2026-11-22 14:53:33 +0000'
 ---
 
 <section id="hero-jual-kayu-dolken">
@@ -438,4 +438,3 @@ last_modified_at: '2026-11-15 14:17:47 +0000'
 💬 **Kusuma Santoso** (Bali)
 
 > "Setuju banget, recommended untuk proyek outdoor, Sukses selalu"
-

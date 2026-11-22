@@ -50,10 +50,10 @@ reviews:
   date: '2024-12-30'
   comment: Panduan perhitungan lengkap dengan contoh kasus. Worksheet template-nya
     sangat berguna untuk planning proyek ceiling dekoratif saya.
-like_count: 132
+like_count: 135
 comment_count: 21
 share_count: 52
-last_modified_at: '2026-10-24 04:16:36 +0000'
+last_modified_at: '2026-11-22 14:53:33 +0000'
 labels:
   mengapa_perhitungan_title: Mengapa Perhitungan Akurat Penting?
   formula_dasar_title: Formula Dasar
@@ -410,7 +410,7 @@ kesimpulan:
     Tim kami akan verify calculations, provide detailed breakdown, dan give best price
     quote.
   cta_link: "/kontak"
-total_updates: 20
+total_updates: 21
 ---
 
 <div class="article-intro py-4">
@@ -475,4 +475,3 @@ total_updates: 20
 💬 **Hidayat Anggraini** (Jakarta Selatan)
 
 > "Pembahasan yang lengkap, langsung saya praktekkan, Thanks ya"
-
