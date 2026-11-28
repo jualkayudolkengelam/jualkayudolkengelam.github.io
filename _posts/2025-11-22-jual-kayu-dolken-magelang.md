@@ -649,11 +649,11 @@ tentang_kota:
     info_tambahan: Kekayaan kuliner dan budaya Magelang yang unik menjadikan kota
       ini destinasi wisata yang lengkap - bukan hanya Borobudur, tapi juga pengalaman
       gastronomi dan budaya Jawa yang autentik dan tak terlupakan.
-like_count: 23
+like_count: 25
 comment_count: 0
-share_count: 13
-total_updates: 11
-last_modified_at: '2026-11-22 14:53:33 +0000'
+share_count: 14
+total_updates: 12
+last_modified_at: '2026-11-28 09:59:55 +0000'
 ---
 
 <!-- ========================================================================

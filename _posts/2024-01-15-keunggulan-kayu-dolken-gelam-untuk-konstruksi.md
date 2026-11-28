@@ -51,10 +51,10 @@ reviews:
   date: '2025-01-04'
   comment: Informasi lengkap tentang kelas kekuatan kayu gelam. Sangat bermanfaat
     untuk referensi proyek gazebo outdoor saya. Recommended!
-like_count: 106
+like_count: 109
 comment_count: 12
 share_count: 36
-last_modified_at: '2026-11-20 10:01:25 +0000'
+last_modified_at: '2026-11-28 09:59:55 +0000'
 definisi_kayu:
   nama_latin: Melaleuca cajuputi
   deskripsi: Kayu gelam adalah jenis kayu keras yang tumbuh di daerah berawa-rawa
@@ -192,7 +192,7 @@ kesimpulan:
   - Investasi jangka panjang yang menguntungkan
   cta_text: Butuh Kayu Dolken Gelam Berkualitas?
   cta_link: "/kontak"
-total_updates: 19
+total_updates: 20
 ---
 
 <div class="article-intro py-4">
@@ -238,3 +238,11 @@ total_updates: 19
 💬 **Budi Irwan** (Serang)
 
 > "Terima kasih atas artikelnya, sekarang lebih paham, Mantap!"
+---
+
+**Komentar - 28 November 2026**
+
+💬 **Bima Hidayat** (Makassar)
+
+> "Sangat informatif, mudah diikuti, Lanjutkan"
+
