@@ -49,9 +49,9 @@ reviews:
   date: '2025-01-02'
   comment: Tabel perbandingan spesifikasi sangat membantu pengambilan keputusan. Informasi
     tentang ketahanan air gelam meyakinkan saya untuk proyek di area kolam.
-like_count: 81
+like_count: 84
 comment_count: 8
-share_count: 30
+share_count: 31
 karakteristik_unik:
   nama_ilmiah: Melaleuca cajuputi
   kepadatan: 900-1000 kg/m³
@@ -287,8 +287,8 @@ kesimpulan:
   - Sustainability yang lebih baik
   cta_text: Tertarik Menggunakan Kayu Dolken Gelam untuk Proyek Anda?
   cta_link: "/kontak"
-total_updates: 16
-last_modified_at: '2026-11-20 10:01:25 +0000'
+total_updates: 17
+last_modified_at: '2026-12-03 14:49:36 +0000'
 ---
 
 <div class="article-intro py-4">

@@ -673,11 +673,11 @@ tentang_kota:
     info_tambahan: Konektivitas Bekasi terus meningkat dengan beroperasinya LRT Jabodebek
       dan berbagai proyek infrastruktur yang memperlancar akses dari dan ke Jakarta
       serta kawasan industri.
-like_count: 31
+like_count: 34
 comment_count: 0
 share_count: 12
-total_updates: 16
-last_modified_at: '2026-10-26 10:30:00 +0000'
+total_updates: 17
+last_modified_at: '2026-12-03 14:49:36 +0000'
 ---
 
 <!-- ========================================================================
