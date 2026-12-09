@@ -669,11 +669,11 @@ tentang_kota:
     info_tambahan: Kekayaan kuliner Bogor yang beragam dan terjangkau menjadikan wisata
       kuliner sebagai daya tarik tambahan bagi jutaan wisatawan yang berkunjung ke
       Kota Hujan setiap tahunnya.
-like_count: 35
+like_count: 37
 comment_count: 0
-share_count: 9
-total_updates: 17
-last_modified_at: '2026-11-15 14:17:47 +0000'
+share_count: 10
+total_updates: 18
+last_modified_at: '2026-12-09 03:25:38 +0000'
 ---
 
 <!-- ========================================================================

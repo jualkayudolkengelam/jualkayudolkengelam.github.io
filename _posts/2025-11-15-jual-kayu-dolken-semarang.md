@@ -542,11 +542,11 @@ area_pengiriman_detail:
   - nama: Java Mall
     icon: bi-cart
     warna: primary
-like_count: 30
+like_count: 31
 comment_count: 0
-share_count: 13
-total_updates: 15
-last_modified_at: '2026-10-13 01:59:10 +0000'
+share_count: 14
+total_updates: 16
+last_modified_at: '2026-12-09 03:25:38 +0000'
 ---
 
 <section id="hero-jual-kayu-dolken">
