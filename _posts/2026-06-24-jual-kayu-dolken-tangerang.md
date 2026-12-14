@@ -599,11 +599,11 @@ tentang_kota:
     info_tambahan: Konektivitas Tangerang semakin baik dengan keberadaan Stasiun Rawa
       Buntu, integrasi KRL Commuter Line, dan akses tol menuju Jakarta, Bandara Soekarno-Hatta,
       serta kawasan industri di Kabupaten Tangerang.
-like_count: 20
+like_count: 21
 comment_count: 0
-share_count: 12
-total_updates: 10
-last_modified_at: '2026-11-22 14:53:33 +0000'
+share_count: 13
+total_updates: 11
+last_modified_at: '2026-12-14 06:51:19 +0000'
 ---
 
 <section id="hero-jual-kayu-dolken">
@@ -675,4 +675,3 @@ last_modified_at: '2026-11-22 14:53:33 +0000'
 💬 **Fajar Nurhaliza** (Manado)
 
 > "Kemarin baru order, maintenance nya gampang, Mantap"
-

@@ -369,11 +369,11 @@ tentang_kota:
     - "<strong>Stasiun Cirebon</strong> Stasiun kereta api utama jalur pantura"
     info_tambahan: Cirebon terhubung dengan jalur pantura Jakarta-Cirebon-Semarang-Surabaya,
       serta akses tol Cipali yang menghubungkan ke Jakarta dan Bandung.
-like_count: 23
+like_count: 25
 comment_count: 0
 share_count: 10
-total_updates: 12
-last_modified_at: '2026-11-28 09:59:55 +0000'
+total_updates: 13
+last_modified_at: '2026-12-14 06:51:19 +0000'
 ---
 
 <section id="hero-jual-kayu-dolken">
