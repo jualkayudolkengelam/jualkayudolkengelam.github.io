@@ -683,11 +683,11 @@ tentang_kota:
     info_tambahan: Keberadaan puluhan perguruan tinggi menjadikan Surabaya kota pelajar
       terbesar di Indonesia Timur, menciptakan ekosistem inovasi, startup teknologi,
       dan industri kreatif yang dinamis dan terus berkembang.
-like_count: 40
+like_count: 42
 comment_count: 0
-share_count: 15
-total_updates: 20
-last_modified_at: '2026-12-03 14:49:36 +0000'
+share_count: 16
+total_updates: 21
+last_modified_at: '2026-12-17 12:43:01 +0000'
 ---
 
 <!-- ========================================================================
@@ -772,4 +772,3 @@ last_modified_at: '2026-12-03 14:49:36 +0000'
 💬 **Linda Hermawan** (Surabaya)
 
 > "Saya sudah pakai, tahan cuaca ekstrem, Betul sekali"
-
