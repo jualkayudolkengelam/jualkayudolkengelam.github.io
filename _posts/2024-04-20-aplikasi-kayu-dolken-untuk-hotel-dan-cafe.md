@@ -51,10 +51,10 @@ reviews:
   date: '2025-01-02'
   comment: Panduan aplikasi kayu dolken untuk interior hotel sangat detail. Tips pemilihan
     ukuran dan finishing sangat bermanfaat.
-like_count: 128
+like_count: 129
 comment_count: 24
 share_count: 50
-last_modified_at: '2026-12-03 14:49:36 +0000'
+last_modified_at: '2026-12-21 14:28:41 +0000'
 tips_desain:
   title: Tips Desain dengan Kayu Dolken
   subtitle: Panduan praktis untuk hasil maksimal
@@ -255,7 +255,7 @@ tips_desain:
       icon: bi-stars
       color: warning
       text: Biophilic design meningkatkan wellness
-total_updates: 14
+total_updates: 15
 ---
 
 Kayu dolken gelam diameter kecil hingga sedang (2-6 cm) menjadi trending dalam desain interior dan eksterior hotel serta cafe modern. Material natural ini memberikan sentuhan rustic yang hangat namun tetap elegan.

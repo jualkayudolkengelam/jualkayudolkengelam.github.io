@@ -358,11 +358,11 @@ tentang_kota:
       wisata"
     info_tambahan: Akses ke Sukabumi terus berkembang dengan keberadaan jalan tol
       Bocimi yang menghubungkan ke Bogor dan Jakarta, serta jalan arteri selatan Jawa.
-like_count: 29
+like_count: 30
 comment_count: 0
 share_count: 9
-total_updates: 15
-last_modified_at: '2026-11-22 14:53:33 +0000'
+total_updates: 16
+last_modified_at: '2026-12-21 14:28:41 +0000'
 ---
 
 <section id="hero-jual-kayu-dolken">

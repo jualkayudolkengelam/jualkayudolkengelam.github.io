@@ -47,7 +47,7 @@ reviews:
   date: '2025-01-04'
   comment: Ide ceiling accent dan partisi dari kayu dolken sangat kreatif. Tips pemilihan
     finishing untuk area outdoor cafe juga sangat berguna. Recommended!
-like_count: 22
+like_count: 24
 comment_count: 0
 share_count: 12
 mengapa_memilih:
@@ -509,8 +509,8 @@ tips_desain:
       icon: bi-tools
       color: warning
       text: DIY simple projects, hire pro untuk complex installation
-total_updates: 11
-last_modified_at: '2026-12-14 06:51:19 +0000'
+total_updates: 12
+last_modified_at: '2026-12-21 14:28:41 +0000'
 ---
 
 <!-- ========================================================================== -->
