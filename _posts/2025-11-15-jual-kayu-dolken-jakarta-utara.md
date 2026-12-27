@@ -699,11 +699,11 @@ hubungi_kami:
     deskripsi: Diskon khusus
   jam_operasional: Senin - Sabtu, 08:00 - 17:00 WIB
   whatsapp_24_7: true
-like_count: 44
+like_count: 46
 comment_count: 1
-share_count: 19
-total_updates: 18
-last_modified_at: '2026-12-17 12:43:01 +0000'
+share_count: 20
+total_updates: 19
+last_modified_at: '2026-12-27 13:28:22 +0000'
 ---
 
 <section id="hero-jual-kayu-dolken">
